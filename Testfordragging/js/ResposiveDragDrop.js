@@ -163,6 +163,7 @@ class ResponsiveEvent{
       let dropTags = EventData.dropTags ?? ".container"
       let transforms = EventData.transforms ?? ["translate(0px,0px)","scale(1)","rotate(0deg)"]
       let enableButtons = EventData.enableButtons ?? [0,1,2,3,4]
+      button.draggable = true
       let event = new DragDrop(element,button,label,dropTags)
       event.setTransforms(transforms)
       let buttonIds = event.getEnableButtons()
