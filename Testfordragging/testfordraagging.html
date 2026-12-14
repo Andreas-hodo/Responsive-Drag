@@ -61,6 +61,7 @@ elements.forEach(element =>{
    })
    ResEvent.enableEvent(element,"cancel")
    button.addEventListener("ResponsiveDragCancel", e =>{ 
+    e.detail.element.parentNode.style.backgroundColor = "red"
     console.log("Drag Canceled!!")
    })
 })
