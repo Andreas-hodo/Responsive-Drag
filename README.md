@@ -215,4 +215,4 @@ document.querySelectorAll(".popup").forEach(popup => {
 - The `element` and `button` fields of `detail` mean different things depending on the event (see [Events](#events)).
 
 ## Preview
-- Follow this link to preview this API: [text](https://andreas-hodo.github.io/Responsive-Drag/Testfordragging/testfordraagging.html)
+- Follow this link to preview this API: [Responsive Drag & Drop API](https://andreas-hodo.github.io/Responsive-Drag/Testfordragging/testfordraagging.html)
