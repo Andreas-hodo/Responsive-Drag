@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36898239/README.md)
+[README.md](https://github.com/user-attachments/files/36898524/README.md)
 # ResponsiveEvent: Responsive Drag & Drop API
 
 A small vanilla JavaScript drag & drop API built on Pointer Events, so it works with mouse, touch and pen.
@@ -18,6 +18,7 @@ While you drag, a **clone** of the element follows the pointer. The original sta
 - [Complete example](#complete-example)
 - [Troubleshooting](#troubleshooting)
 - [Known limitations](#known-limitations)
+- [Preview](#Preview)
 
 ## Requirements and loading
 
@@ -212,3 +213,6 @@ document.querySelectorAll(".popup").forEach(popup => {
 - If the element has a CSS `transition`, the clone inherits it through its classes and can appear to lag behind the pointer.
 - `draggable = true` is set on the handle. In some browsers (Firefox is not verified) the native drag-and-drop of the browser might start and interrupt the drag.
 - The `element` and `button` fields of `detail` mean different things depending on the event (see [Events](#events)).
+
+## Preview
+- Follow this link to preview this API: [text](https://andreas-hodo.github.io/Responsive-Drag/Testfordragging/testfordraagging.html)
